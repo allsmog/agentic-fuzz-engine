@@ -1,5 +1,8 @@
 # Agentic Fuzz Engine
 
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![CI](https://github.com/allsmog/agentic-fuzz-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/allsmog/agentic-fuzz-engine/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="docs/assets/agentic-fuzz-engine-mascot.png" alt="Agentic Fuzz Engine fuzzy robot mascot" width="420">
 </p>
@@ -7,6 +10,8 @@
 Agentic Fuzz Engine is a local-first agentic fuzzing framework and Claude Code plugin for security testing, vulnerability research, and automated fuzzing workflows. It coordinates specialist agents, MCP tools, benchmark fixtures, fuzzing backends, symbolic execution workers, SARIF reachability checks, and patch validation without requiring hosted infrastructure.
 
 The project is designed for researchers and engineers who want a practical agentic security testing loop around C, C++, and JVM targets while keeping execution explicit, inspectable, and local.
+
+[Architecture](ARCHITECTURE.md) · [Distribution](#distribution) · [License](LICENSE)
 
 ## Distribution
 
@@ -18,10 +23,6 @@ This repository has two separately installed surfaces:
 - The Claude Code plugin lives in `claude-plugin/agentic-fuzz-engine` and
   carries a vendored runtime so it can be installed independently of the
   Python package. The wheel does not contain the plugin.
-
-## Keywords
-
-agentic fuzzing, Claude Code plugin, MCP security tools, automated fuzzing, vulnerability research, security testing, libFuzzer, AFL++, LibAFL, SymCC, SymQEMU, Z3, CodeQL, Joern, SootUp, SARIF reachability, Jazzer, sanitizer triage, crash dedupe, patch validation
 
 ## Why Use It
 
